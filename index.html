@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NIKI LAB | Technology & Robotics</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #061326, #073b75, #061326);
+    color: white;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background: #061326;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #087bea;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #22aaff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #22aaff;
+}
+
+section {
+    min-height: 75vh;
+    padding: 100px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: #22aaff;
+}
+
+h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #c5d8ee;
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 650px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 30px;
+    background: #078bea;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #22aaff;
+    transform: translateY(-3px);
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background: #102b49;
+    border: 1px solid #087bea;
+    border-radius: 12px;
+    padding: 30px;
+    width: 260px;
+}
+
+.card h3 {
+    color: #22aaff;
+    margin-bottom: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #087bea;
+    color: #9bb9d8;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NIKI LAB.</div>
+
+    <nav>
+        <a href="#home">Начало</a>
+        <a href="#projects">Проекти</a>
+        <a href="#about">За нас</a>
+        <a href="#contact">Контакт</a>
+    </nav>
+</header>
+
+<section id="home">
+    <h1>WELCOME TO <span>NIKI LAB</span></h1>
+    <p>Technology. Robotics. Innovation.</p>
+    <a href="#projects" class="button">Разгледай проектите</a>
+</section>
+
+<section id="projects">
+    <h2>OUR PROJECTS</h2>
+    <p>Открий нашите инженерни творения.</p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>ROBOTICS</h3>
+            <p>Интелигентни роботи и иновативни машини.</p>
+        </div>
+
+        <div class="card">
+            <h3>ELECTRONICS</h3>
+            <p>Електронни експерименти и устройства.</p>
+        </div>
+
+        <div class="card">
+            <h3>TECHNOLOGY</h3>
+            <p>Нови идеи и дигитални решения.</p>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>ABOUT NIKI LAB</h2>
+    <p>
+        NIKI LAB е технологична марка,
+        посветена на роботиката, инженерството
+        и иновациите. Превръщаме идеите в реалност.
+    </p>
+</section>
+
+<section id="contact">
+    <h2>CONTACT</h2>
+    <p>Интересуваш се от нашите проекти?</p>
+    <a href="mailto:contact@nikilab.com" class="button">
+        Свържи се с нас
+    </a>
+</section>
+
+<footer>
+    © 2026 NIKI LAB. All rights reserved.
+</footer>
+
+</body>
+</html>
